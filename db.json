@@ -1,0 +1,54 @@
+{
+  "contacts": [
+    {
+      "id": "1",
+      "first_name": "Alfred",
+      "last_name": "Kuhlman",
+      "email": "alfred@test.com",
+      "text": "Lorem ipsum dolor sit amet."
+    },
+    {
+      "id": "2",
+      "first_name": "Frederick",
+      "last_name": "Jerde",
+      "email": "frederick@test.com",
+      "text": "Consectetur adipiscing elit."
+    },
+    {
+      "id": "3",
+      "first_name": "Joannie",
+      "last_name": "McLaughlin",
+      "email": "joannie@test.com",
+      "text": "Sed do eiusmod tempor."
+    },
+    {
+      "id": "4",
+      "first_name": "Odie",
+      "last_name": "Koss",
+      "email": "odie@test.com",
+      "text": "Incididunt ut labore et dolore."
+    },
+    {
+      "first_name": "Ednaa",
+      "last_name": "Ondricka",
+      "email": "edna@test.com",
+      "text": "Magna aliqua ut enim ad minim.",
+      "id": "5"
+    },
+    {
+      "id": "2de0",
+      "first_name": "saikat",
+      "last_name": "ghosh",
+      "email": "saikat@gmail.com",
+      "text": ""
+    },
+    {
+      "id": "b22a",
+      "first_name": "",
+      "last_name": "",
+      "email": "",
+      "phone": "",
+      "text": ""
+    }
+  ]
+}
